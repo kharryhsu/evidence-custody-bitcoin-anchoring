@@ -60,10 +60,8 @@ I will measure proof size, verification time, and number of timestamp submission
 
 ## 5. Related Work
 
-- [OpenTimestamps](https://opentimestamps.org) (anchoring layer and baseline for Approach A)
-- [RFC 3161, Time-Stamp Protocol](https://www.rfc-editor.org/rfc/rfc3161) (baseline for Approach D)
-- [RFC 4998, Evidence Record Syntax (ERS)](https://www.rfc-editor.org/rfc/rfc4998) (long-term archival timestamp renewal without blockchain)
-- [RFC 6962, Certificate Transparency](https://www.rfc-editor.org/rfc/rfc6962) (domain-separated Merkle trees and append-only transparency logs)
-- [Haber and Stornetta (1991), "How to Time-Stamp a Digital Document"](https://doi.org/10.1007/BF00196791), *Journal of Cryptology* (hash-linked timestamping)
+- [OpenTimestamps](https://opentimestamps.org) (Bitcoin anchoring layer and Approach A baseline)
+- [RFC 3161, Time-Stamp Protocol](https://www.rfc-editor.org/rfc/rfc3161) (Approach D baseline)
+- [RFC 6962, Certificate Transparency](https://www.rfc-editor.org/rfc/rfc6962) (domain-separated Merkle trees)
 - [Nakamoto (2008), "Bitcoin: A Peer-to-Peer Electronic Cash System"](https://bitcoin.org/bitcoin.pdf) (Proof-of-Work security basis)
-- [Taiwan Ministry of Justice b-JADE (司法聯盟鏈)](https://b-jade.moj.gov.tw/) and [EU eIDAS Regulation (EU) 910/2014 / 2024/1183](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) (real-world institutional and legal context)
+- [Taiwan Ministry of Justice b-JADE (司法聯盟鏈)](https://b-jade.moj.gov.tw/) and [EU eIDAS Regulation (EU) 2024/1183](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) (institutional and legal baselines)
