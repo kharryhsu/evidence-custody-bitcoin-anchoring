@@ -1,0 +1,65 @@
+{
+  "created_utc": "2026-12-20T07:37:02.690455Z",
+  "num_files": 10,
+  "approach_a": {
+    "submissions": 10,
+    "total_pending_proof_bytes": 7595
+  },
+  "approach_b_runs": [
+    {
+      "run": 1,
+      "out_dir": "results/live/approach_b_run1",
+      "ots_path": "results/live/approach_b_run1/anchor_manifest.json.ots",
+      "submitted_utc": "2026-12-20T07:36:36.804217Z",
+      "stamp_elapsed_ms": 1581.42,
+      "pending_proof_bytes": 910,
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ]
+    },
+    {
+      "run": 2,
+      "out_dir": "results/live/approach_b_run2",
+      "ots_path": "results/live/approach_b_run2/anchor_manifest.json.ots",
+      "submitted_utc": "2026-12-20T07:36:38.387718Z",
+      "stamp_elapsed_ms": 1882.11,
+      "pending_proof_bytes": 875,
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ]
+    },
+    {
+      "run": 3,
+      "out_dir": "results/live/approach_b_run3",
+      "ots_path": "results/live/approach_b_run3/anchor_manifest.json.ots",
+      "submitted_utc": "2026-12-20T07:36:40.271582Z",
+      "stamp_elapsed_ms": 2000.23,
+      "pending_proof_bytes": 875,
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ]
+    }
+  ],
+  "approach_c": {
+    "submissions": 0,
+    "anchor_proof_bytes": 0
+  },
+  "approach_d_public": {
+    "submissions": 1,
+    "tsa_url": "https://freetsa.org/tsr",
+    "stamp_elapsed_ms": 465.02,
+    "gen_time": "Dec 20 07:37:01.761 2026 GMT",
+    "proof_size_bytes": 4662,
+    "verified_immediately": true,
+    "verify_ms": 9.13
+  }
+}

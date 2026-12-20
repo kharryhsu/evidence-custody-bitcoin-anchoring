@@ -1,0 +1,137 @@
+{
+  "approach": "A",
+  "submissions": 10,
+  "total_proof_size_bytes": 7595,
+  "stamps": [
+    {
+      "rel_path": "emails/evidence_0000.eml",
+      "sha256": "32d145a9ceee7d392aaaf894a5f1babe186d880385caa5094c83d91076162cae",
+      "ots_path": "results/live/approach_a/ots_files/emails__evidence_0000.eml.ots",
+      "proof_size_bytes": 910,
+      "submitted_utc": "2026-12-20T07:36:42.272958Z",
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ]
+    },
+    {
+      "rel_path": "emails/evidence_0004.eml",
+      "sha256": "4d2079177a4736c2a71f6753c13e29fabefdb8b739512cb98ee8a634dcae0ab4",
+      "ots_path": "results/live/approach_a/ots_files/emails__evidence_0004.eml.ots",
+      "proof_size_bytes": 805,
+      "submitted_utc": "2026-12-20T07:36:44.283886Z",
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ]
+    },
+    {
+      "rel_path": "emails/evidence_0008.eml",
+      "sha256": "339f7066e5491df380243f4c8a9ab101f89e33cd1115c716132e364282f212e8",
+      "ots_path": "results/live/approach_a/ots_files/emails__evidence_0008.eml.ots",
+      "proof_size_bytes": 840,
+      "submitted_utc": "2026-12-20T07:36:45.911738Z",
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ]
+    },
+    {
+      "rel_path": "images/evidence_0002.bin",
+      "sha256": "dc534a72bbfa05ea9ddbbb838962448f7e7d879c8948192ab398a7c9133ca66a",
+      "ots_path": "results/live/approach_a/ots_files/images__evidence_0002.bin.ots",
+      "proof_size_bytes": 665,
+      "submitted_utc": "2026-12-20T07:36:47.858468Z",
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ]
+    },
+    {
+      "rel_path": "images/evidence_0006.bin",
+      "sha256": "55aef6aaaa714ee90745ac884e65c5a199e09ea77541e4113483413ac73ed7ed",
+      "ots_path": "results/live/approach_a/ots_files/images__evidence_0006.bin.ots",
+      "proof_size_bytes": 700,
+      "submitted_utc": "2026-12-20T07:36:49.429857Z",
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ]
+    },
+    {
+      "rel_path": "logs/evidence_0001.log",
+      "sha256": "dae4e353ff05254f985db44e071f1b028cf8360fd220c4eb32d117113c49268e",
+      "ots_path": "results/live/approach_a/ots_files/logs__evidence_0001.log.ots",
+      "proof_size_bytes": 665,
+      "submitted_utc": "2026-12-20T07:36:51.558778Z",
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ]
+    },
+    {
+      "rel_path": "logs/evidence_0005.log",
+      "sha256": "98b0daefb44cf5d86661eeed0666b907a0735fd5907f6b32e2b8046db321e5e7",
+      "ots_path": "results/live/approach_a/ots_files/logs__evidence_0005.log.ots",
+      "proof_size_bytes": 735,
+      "submitted_utc": "2026-12-20T07:36:53.332380Z",
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ]
+    },
+    {
+      "rel_path": "logs/evidence_0009.log",
+      "sha256": "39b42afbbb6ccc16fe09b82b708a4216fe72f1f746fdf90566575f3597fd52d3",
+      "ots_path": "results/live/approach_a/ots_files/logs__evidence_0009.log.ots",
+      "proof_size_bytes": 735,
+      "submitted_utc": "2026-12-20T07:36:55.335809Z",
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ]
+    },
+    {
+      "rel_path": "reports/evidence_0003.json",
+      "sha256": "2a6b63c84655d082e42bf43bf58712ea184ad89f8217f8d73313615145e2a5a9",
+      "ots_path": "results/live/approach_a/ots_files/reports__evidence_0003.json.ots",
+      "proof_size_bytes": 805,
+      "submitted_utc": "2026-12-20T07:36:57.336747Z",
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ]
+    },
+    {
+      "rel_path": "reports/evidence_0007.json",
+      "sha256": "9c7459180997d56844d607ce8c7e64c233b09fe28f2270441bc787492fb54549",
+      "ots_path": "results/live/approach_a/ots_files/reports__evidence_0007.json.ots",
+      "proof_size_bytes": 735,
+      "submitted_utc": "2026-12-20T07:36:59.355909Z",
+      "pending_calendars": [
+        "https://alice.btc.calendar.opentimestamps.org",
+        "https://bob.btc.calendar.opentimestamps.org",
+        "https://btc.calendar.catallaxy.com",
+        "https://finney.calendar.eternitywall.com"
+      ]
+    }
+  ]
+}

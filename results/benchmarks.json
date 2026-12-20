@@ -1,0 +1,86 @@
+[
+  {
+    "num_files": 10,
+    "A": {
+      "submissions": 10,
+      "anchor_proof_bytes": 790,
+      "verify_median_ms": 0.37
+    },
+    "B": {
+      "submissions": 1,
+      "anchor_proof_bytes": 79,
+      "single_file_inclusion_proof_bytes": 365,
+      "case_metadata_bytes": 4795,
+      "verify_median_ms": 0.91
+    },
+    "C": {
+      "submissions": 0,
+      "anchor_proof_bytes": 0,
+      "case_metadata_bytes": 4795,
+      "verify_median_ms": 0.83
+    },
+    "D": {
+      "submissions": 1,
+      "anchor_proof_bytes": 1562,
+      "single_file_inclusion_proof_bytes": 365,
+      "case_metadata_bytes": 4795,
+      "verify_median_ms": 7.25
+    }
+  },
+  {
+    "num_files": 100,
+    "A": {
+      "submissions": 100,
+      "anchor_proof_bytes": 7900,
+      "verify_median_ms": 3.6
+    },
+    "B": {
+      "submissions": 1,
+      "anchor_proof_bytes": 79,
+      "single_file_inclusion_proof_bytes": 638,
+      "case_metadata_bytes": 15966,
+      "verify_median_ms": 3.91
+    },
+    "C": {
+      "submissions": 0,
+      "anchor_proof_bytes": 0,
+      "case_metadata_bytes": 15966,
+      "verify_median_ms": 3.8
+    },
+    "D": {
+      "submissions": 1,
+      "anchor_proof_bytes": 1562,
+      "single_file_inclusion_proof_bytes": 638,
+      "case_metadata_bytes": 15966,
+      "verify_median_ms": 10.94
+    }
+  },
+  {
+    "num_files": 1000,
+    "A": {
+      "submissions": 1000,
+      "anchor_proof_bytes": 79000,
+      "verify_median_ms": 37.02
+    },
+    "B": {
+      "submissions": 1,
+      "anchor_proof_bytes": 79,
+      "single_file_inclusion_proof_bytes": 911,
+      "case_metadata_bytes": 127547,
+      "verify_median_ms": 35.93
+    },
+    "C": {
+      "submissions": 0,
+      "anchor_proof_bytes": 0,
+      "case_metadata_bytes": 127547,
+      "verify_median_ms": 35.94
+    },
+    "D": {
+      "submissions": 1,
+      "anchor_proof_bytes": 1562,
+      "single_file_inclusion_proof_bytes": 911,
+      "case_metadata_bytes": 127547,
+      "verify_median_ms": 42.9
+    }
+  }
+]

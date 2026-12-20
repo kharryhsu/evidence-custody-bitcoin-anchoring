@@ -1,0 +1,22 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Private signing keys (keep public keys and CA certificates for verification)
+custodian_ed25519.pem
+*_private.pem
+*.key
+
+# Pre-upgrade backups written by `ots upgrade`
+*.bak
+
+# Editor / OS clutter
+.DS_Store
+.vscode/
+.idea/

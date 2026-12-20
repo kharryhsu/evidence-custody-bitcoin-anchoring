@@ -1,0 +1,13 @@
+{
+  "approach": "C",
+  "case_id": "CASE-LIVE-C",
+  "submissions": 0,
+  "merkle_root": "1c66b07d79e91d3272cae337123a5d9bace571634abb83ec13bf774c03499462",
+  "log_head": "1cb92d1cbbc305f37a2b5d54ba5ecf06f0fe9ba00e1f677650a4e19d208e7fba",
+  "log_seq": 4,
+  "manifest_path": "results/live/approach_c/case_manifest.json",
+  "proofs_path": "results/live/approach_c/inclusion_proofs.json",
+  "log_path": "results/live/approach_c/custody_log.jsonl",
+  "anchor_path": "results/live/approach_c/anchor_manifest.json",
+  "anchor_proof_size_bytes": 0
+}

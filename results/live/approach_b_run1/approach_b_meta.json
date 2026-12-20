@@ -1,0 +1,28 @@
+{
+  "approach": "B",
+  "case_id": "CASE-LIVE-B-1",
+  "submissions": 1,
+  "merkle_root": "1c66b07d79e91d3272cae337123a5d9bace571634abb83ec13bf774c03499462",
+  "log_head": "2968f163041fb2b3426ffc20436a14df82afde90f0f598c3a92053eb48449c02",
+  "log_seq": 4,
+  "manifest_path": "results/live/approach_b_run1/case_manifest.json",
+  "proofs_path": "results/live/approach_b_run1/inclusion_proofs.json",
+  "log_path": "results/live/approach_b_run1/custody_log.jsonl",
+  "anchor_path": "results/live/approach_b_run1/anchor_manifest.json",
+  "ots_path": "results/live/approach_b_run1/anchor_manifest.json.ots",
+  "anchor_proof_size_bytes": 910,
+  "ots_stamp_meta": {
+    "target_path": "results/live/approach_b_run1/anchor_manifest.json",
+    "ots_path": "results/live/approach_b_run1/anchor_manifest.json.ots",
+    "submitted_utc": "2026-12-20T07:36:36.804217Z",
+    "stamp_elapsed_ms": 1581.42,
+    "proof_size_bytes": 910,
+    "pending_calendars": [
+      "https://alice.btc.calendar.opentimestamps.org",
+      "https://bob.btc.calendar.opentimestamps.org",
+      "https://btc.calendar.catallaxy.com",
+      "https://finney.calendar.eternitywall.com"
+    ],
+    "bitcoin_attestations": []
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "checked_utc": "2026-12-20T09:35:33.741128Z",
+  "min_confirmations": 6,
+  "approach_b_runs": [
+    {
+      "run": 1,
+      "submitted_utc": "2026-12-20T07:36:36.804217Z",
+      "upgrade": {
+        "ots_path": "results/live/approach_b_run1/anchor_manifest.json.ots",
+        "checked_utc": "2026-12-20T09:33:40.640150Z",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "Got 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nCalendar https://btc.calendar.catallaxy.com: no complete answer within 5 seconds\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nCalendar https://finney.calendar.eternitywall.com: Pending confirmation in Bitcoin blockchain\nSuccess! Timestamp complete",
+        "upgrade_elapsed_ms": 7683.13,
+        "proof_size_bytes": 1876,
+        "upgraded": true,
+        "pending_calendars": [
+          "https://alice.btc.calendar.opentimestamps.org",
+          "https://bob.btc.calendar.opentimestamps.org",
+          "https://btc.calendar.catallaxy.com",
+          "https://finney.calendar.eternitywall.com"
+        ],
+        "bitcoin_attestations": [
+          {
+            "height": 980901,
+            "merkle_root_hex": "0e4bb68b999a9b9897c89968662ceca4c6a39e4fadd8a2c1bceedebe3e4ee725"
+          }
+        ]
+      },
+      "verify": {
+        "ok": true,
+        "errors": [],
+        "ots": {
+          "ok": true,
+          "errors": [],
+          "block_height": 980901,
+          "block_hash": "000000000000000000017fb3c30497865180a754b19ed7b8e440d874fa7fe04d",
+          "block_timestamp": 1797753484,
+          "merkle_root": "0e4bb68b999a9b9897c89968662ceca4c6a39e4fadd8a2c1bceedebe3e4ee725",
+          "confirmations": 7,
+          "pow_header_verified": true,
+          "explorers_checked": [
+            "blockstream.info",
+            "blockchain.info"
+          ],
+          "proof_size_bytes": 1876,
+          "verify_ms": 5252.6
+        },
+        "verify_ms": 5255.22,
+        "submit_to_block_time_sec": 1287.2,
+        "submit_to_verified_sec": 7023.8
+      }
+    },
+    {
+      "run": 2,
+      "submitted_utc": "2026-12-20T07:36:38.387718Z",
+      "upgrade": {
+        "ots_path": "results/live/approach_b_run2/anchor_manifest.json.ots",
+        "checked_utc": "2026-12-20T09:33:53.580125Z",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "Calendar https://finney.calendar.eternitywall.com: Pending confirmation in Bitcoin blockchain\nCalendar https://btc.calendar.catallaxy.com: Pending confirmation in Bitcoin blockchain\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nSuccess! Timestamp complete",
+        "upgrade_elapsed_ms": 2730.97,
+        "proof_size_bytes": 1841,
+        "upgraded": true,
+        "pending_calendars": [
+          "https://alice.btc.calendar.opentimestamps.org",
+          "https://bob.btc.calendar.opentimestamps.org",
+          "https://btc.calendar.catallaxy.com",
+          "https://finney.calendar.eternitywall.com"
+        ],
+        "bitcoin_attestations": [
+          {
+            "height": 980901,
+            "merkle_root_hex": "0e4bb68b999a9b9897c89968662ceca4c6a39e4fadd8a2c1bceedebe3e4ee725"
+          }
+        ]
+      },
+      "verify": {
+        "ok": true,
+        "errors": [],
+        "ots": {
+          "ok": true,
+          "errors": [],
+          "block_height": 980901,
+          "block_hash": "000000000000000000017fb3c30497865180a754b19ed7b8e440d874fa7fe04d",
+          "block_timestamp": 1797753484,
+          "merkle_root": "0e4bb68b999a9b9897c89968662ceca4c6a39e4fadd8a2c1bceedebe3e4ee725",
+          "confirmations": 7,
+          "pow_header_verified": true,
+          "explorers_checked": [
+            "blockstream.info",
+            "blockchain.info"
+          ],
+          "proof_size_bytes": 1841,
+          "verify_ms": 5950.22
+        },
+        "verify_ms": 5951.37,
+        "submit_to_block_time_sec": 1285.6,
+        "submit_to_verified_sec": 7035.2
+      }
+    },
+    {
+      "run": 3,
+      "submitted_utc": "2026-12-20T07:36:40.271582Z",
+      "upgrade": {
+        "ots_path": "results/live/approach_b_run3/anchor_manifest.json.ots",
+        "checked_utc": "2026-12-20T09:34:02.263052Z",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "Calendar https://finney.calendar.eternitywall.com: Pending confirmation in Bitcoin blockchain\nCalendar https://btc.calendar.catallaxy.com: Pending confirmation in Bitcoin blockchain\nGot 1 attestation(s) from https://alice.btc.calendar.opentimestamps.org\nGot 1 attestation(s) from https://bob.btc.calendar.opentimestamps.org\nSuccess! Timestamp complete",
+        "upgrade_elapsed_ms": 2692.5,
+        "proof_size_bytes": 1841,
+        "upgraded": true,
+        "pending_calendars": [
+          "https://alice.btc.calendar.opentimestamps.org",
+          "https://bob.btc.calendar.opentimestamps.org",
+          "https://btc.calendar.catallaxy.com",
+          "https://finney.calendar.eternitywall.com"
+        ],
+        "bitcoin_attestations": [
+          {
+            "height": 980901,
+            "merkle_root_hex": "0e4bb68b999a9b9897c89968662ceca4c6a39e4fadd8a2c1bceedebe3e4ee725"
+          }
+        ]
+      },
+      "verify": {
+        "ok": true,
+        "errors": [],
+        "ots": {
+          "ok": true,
+          "errors": [],
+          "block_height": 980901,
+          "block_hash": "000000000000000000017fb3c30497865180a754b19ed7b8e440d874fa7fe04d",
+          "block_timestamp": 1797753484,
+          "merkle_root": "0e4bb68b999a9b9897c89968662ceca4c6a39e4fadd8a2c1bceedebe3e4ee725",
+          "confirmations": 7,
+          "pow_header_verified": true,
+          "explorers_checked": [
+            "blockstream.info",
+            "blockchain.info"
+          ],
+          "proof_size_bytes": 1841,
+          "verify_ms": 6473.74
+        },
+        "verify_ms": 6475.54,
+        "submit_to_block_time_sec": 1283.7,
+        "submit_to_verified_sec": 7042.0
+      }
+    }
+  ],
+  "approach_a": {
+    "total_files": 10,
+    "upgraded_count": 10,
+    "total_proof_bytes": 17255,
+    "verify": {
+      "ok": true,
+      "errors": [],
+      "verified_files": 10,
+      "verify_ms": 55297.79
+    }
+  }
+}

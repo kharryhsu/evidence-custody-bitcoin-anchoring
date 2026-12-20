@@ -1,0 +1,30 @@
+{
+  "approach": "D",
+  "tsa_mode": "public",
+  "case_id": "CASE-LIVE-D",
+  "submissions": 1,
+  "merkle_root": "1c66b07d79e91d3272cae337123a5d9bace571634abb83ec13bf774c03499462",
+  "log_head": "a1603992bea2ed6c66e9b99615c8fc421ad25236a99eb35265c1d9829744dbc7",
+  "log_seq": 4,
+  "manifest_path": "results/live/approach_d_public/case_manifest.json",
+  "proofs_path": "results/live/approach_d_public/inclusion_proofs.json",
+  "log_path": "results/live/approach_d_public/custody_log.jsonl",
+  "anchor_path": "results/live/approach_d_public/anchor_manifest.json",
+  "tsr_path": "results/live/approach_d_public/tsa/anchor_manifest.json.tsr",
+  "ca_file": "results/live/approach_d_public/tsa/certs/freetsa_cacert.pem",
+  "untrusted_cert": "results/live/approach_d_public/tsa/certs/freetsa_tsa.crt",
+  "anchor_proof_size_bytes": 4662,
+  "tsa_stamp_meta": {
+    "target_path": "results/live/approach_d_public/anchor_manifest.json",
+    "tsq_path": "results/live/approach_d_public/tsa/anchor_manifest.json.tsq",
+    "tsr_path": "results/live/approach_d_public/tsa/anchor_manifest.json.tsr",
+    "tsa_url": "https://freetsa.org/tsr",
+    "ca_file": "results/live/approach_d_public/tsa/certs/freetsa_cacert.pem",
+    "untrusted_cert": "results/live/approach_d_public/tsa/certs/freetsa_tsa.crt",
+    "submitted_utc": "2026-12-20T07:37:01.363648Z",
+    "stamp_elapsed_ms": 465.02,
+    "proof_size_bytes": 4662,
+    "gen_time": "Dec 20 07:37:01.761 2026 GMT",
+    "status": "Granted."
+  }
+}

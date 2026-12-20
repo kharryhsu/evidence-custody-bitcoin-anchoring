@@ -1,0 +1,94 @@
+[
+  {
+    "id": "T1",
+    "scenario": "Modified evidence file (post-anchor)",
+    "A": "Detected",
+    "B": "Detected",
+    "C": "Detected",
+    "D": "Detected"
+  },
+  {
+    "id": "T2",
+    "scenario": "Deleted evidence file (post-anchor)",
+    "A": "Detected",
+    "B": "Detected",
+    "C": "Detected",
+    "D": "Detected"
+  },
+  {
+    "id": "T3",
+    "scenario": "Modified custody log entry",
+    "A": "N/A (no log)",
+    "B": "Detected",
+    "C": "Detected",
+    "D": "Detected"
+  },
+  {
+    "id": "T4",
+    "scenario": "Truncated custody log (drop tail entry)",
+    "A": "N/A (no log)",
+    "B": "Detected",
+    "C": "Missed",
+    "D": "Detected"
+  },
+  {
+    "id": "T5",
+    "scenario": "Full file + log rebuild by custodian",
+    "A": "Detected",
+    "B": "Detected",
+    "C": "Missed",
+    "D": "Detected"
+  },
+  {
+    "id": "T6",
+    "scenario": "Injected/substituted extra file in case",
+    "A": "Missed",
+    "B": "Detected",
+    "C": "Detected",
+    "D": "Detected"
+  },
+  {
+    "id": "T7",
+    "scenario": "Forged log entry (untrusted key)",
+    "A": "N/A (no log)",
+    "B": "Detected",
+    "C": "Detected",
+    "D": "Detected"
+  },
+  {
+    "id": "T8",
+    "scenario": "Backdated timestamp by compromised TSA (2024 claim in 2026)",
+    "A": "Blocked (Bitcoin PoW)",
+    "B": "Blocked (Bitcoin PoW)",
+    "C": "N/A (no timestamp)",
+    "D": "Missed (backdated token verified OK)",
+    "details": "openssl ts -verify returned ok=True, gen_time=Jun 15 12:00:00 2024 GMT"
+  },
+  {
+    "id": "T9",
+    "scenario": "Pre-anchor file omission / fabrication (before first anchor)",
+    "A": "Missed",
+    "B": "Missed",
+    "C": "Missed",
+    "D": "Missed",
+    "details": "Honest blind spot: no cryptographic anchor can detect omissions prior to anchoring."
+  },
+  {
+    "id": "T10",
+    "scenario": "Split-view equivocation (two conflicting anchored histories)",
+    "A": "Missed",
+    "B": "Missed",
+    "C": "Missed",
+    "D": "Missed",
+    "details": "Both histories verify independently; preventing equivocation requires a monitored case-ID stream."
+  },
+  {
+    "id": "T11",
+    "scenario": "Spoofed single block explorer API response",
+    "A": "Detected (2-explorer check)",
+    "B": "Detected",
+    "C": "N/A (no explorer)",
+    "D": "N/A (uses X.509 CA)",
+    "details": "Multi-explorer cross-check + local 80-byte PoW header validation catches single-API spoofing."
+  }
+]
