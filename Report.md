@@ -5,6 +5,16 @@
 
 ---
 
+## Quick Summary
+
+- **Problem:** When one custodian holds both digital evidence files and the custody log, they can quietly edit files and rebuild the whole log later.
+- **Proposed Method (Approach B):** Group case files in a domain-separated SHA-256 Merkle tree (RFC 6962), record handling events in an Ed25519-signed hash-chained log, and anchor one compact commitment (`case_merkle_root` + `log_head`) to Bitcoin through OpenTimestamps.
+- **Comparison:** Evaluated four approaches (A: per-file OTS, B: proposed, C: unanchored log, D: RFC 3161 TSA) across an 11-scenario tampering matrix (`T1` to `T11`), 10 / 100 / 1,000-file scaling benchmarks, and live runs on Bitcoin mainnet and FreeTSA (12/12 `pytest` tests passing).
+- **Main Results:** Approach B catches all post-anchor file and log tampering (`T1` to `T7`) plus a spoofed single block explorer (`T11`), blocks compromised-TSA backdating (`T8`, which passes `openssl ts -verify` in D), and stays at $O(1)$ submissions per case. Live mainnet anchors confirmed in Bitcoin block `#980901` (7 confirmations, ~1h 57m total wait, `1,841` to `1,876 B` upgraded vs. `17,255 B` for A and `4,662 B` for FreeTSA).
+- **Honest Limits:** No anchor catches files omitted before the first anchor (`T9`) or stops split-view equivocation (`T10`). Regulated TSAs (like EU eIDAS QTSPs), WORM storage, or Taiwan's b-JADE remain better in routine domestic settings; Bitcoin anchoring is most useful as an independent backstop in low-trust, cross-border, or long-term archival cases.
+
+---
+
 ## 1. Introduction
 
 When a single custodian keeps both digital evidence files and the custody log that records how those files were handled, outside verifiers have a clear trust problem: if the custodian controls the storage and the signing keys, what stops them from quietly editing an evidence file and rebuilding the entire log later?
@@ -273,3 +283,31 @@ Building and testing Approaches **A through D** shows that Bitcoin anchoring via
 6. ISO/IEC 27037:2012, *Guidelines for identification, collection, acquisition and preservation of digital evidence*: [https://www.iso.org/standard/44381.html](https://www.iso.org/standard/44381.html)
 7. EU eIDAS Regulation (EU) No 910/2014 and (EU) 2024/1183: [https://eur-lex.europa.eu/eli/reg/2024/1183/oj](https://eur-lex.europa.eu/eli/reg/2024/1183/oj)
 8. Taiwan Ministry of Justice Judicial Consortium Blockchain (b-JADE / 司法聯盟鏈): [https://b-jade.moj.gov.tw/](https://b-jade.moj.gov.tw/)
+
+---
+
+## 10. License
+
+```text
+MIT License
+
+Copyright (c) 2026 Ratchanon Hsu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
